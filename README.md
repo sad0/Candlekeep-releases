@@ -4,6 +4,12 @@ Mod manager for the Infinity Engine Enhanced Editions: Baldur's Gate EE (+ Siege
 
 This repository holds the releases. Download the latest one from [Releases](../../releases).
 
+![Set up my game: a few questions, then a ready mod pack](docs/img/candlekeep-0.7.0-setup-pack.png)
+
+![Review install plan: checks, install order and the snapshot taken first](docs/img/candlekeep-0.7.0-review-plan.png)
+
+![Components of a mod, grouped by section, with recommendations](docs/img/candlekeep-0.7.0-components.png)
+
 - **Set up my game**: a few questions, a ready mod pack, then adjust it.
 - **Catalog** of 600+ WeiDU mods with their components and sourced compatibility rules.
 - **Conflicts shown before installing**, with the choices side by side and the recommended one first.
