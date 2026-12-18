@@ -23,3 +23,7 @@ This repository holds the releases. Download the latest one from [Releases](../.
 
 ## Feedback
 Bug reports and ideas: the Sado Mods Discord, or an issue in this repository.
+
+## Support
+
+Everything here is free and stays free. If you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/johnsad0) ☕ A tip gives no perks: no early access, no exclusive builds or features.
